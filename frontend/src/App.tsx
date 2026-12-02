@@ -2,6 +2,7 @@ import { Routes, Route, Link } from 'react-router-dom'
 import { House, LogIn } from 'lucide-react'
 import Home from './pages/Home'
 import Login from './pages/Login'
+import ChartTest from './pages/ChartTest'
 function App() {
   return (
     <div>
@@ -20,6 +21,7 @@ function App() {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/login" element={<Login />} />
+        <Route path="/charts" element={<ChartTest />} />
       </Routes>
     </div>
   )
